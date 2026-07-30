@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | TikTok Reporter</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="fixed top-0 w-full z-50 bg-[#0a0a0a]/80 backdrop-blur-xl border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-[#ff0050] to-[#00f2ea] flex items-center justify-center">
+            <i class="fab fa-tiktok text-white text-lg"></i>
+          </div>
+          <span class="text-white font-bold text-lg tracking-tight">TikTok<span class="text-[#ff0050]">Reporter</span></span>
+        </a>
+        <div class="hidden md:flex items-center gap-1">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="history.html" class="nav-link">History</a>
+          <a href="about.html" class="nav-link active">About</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </div>
+        <button id="mobileMenuBtn" class="md:hidden text-white/60 hover:text-white text-xl p-2">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden px-4 pb-4 border-t border-white/5 pt-3">
+      <a href="index.html" class="block py-2 text-white/80 hover:text-[#ff0050]">Home</a>
+      <a href="history.html" class="block py-2 text-white/80 hover:text-[#ff0050]">History</a>
+      <a href="about.html" class="block py-2 text-white/80 hover:text-[#ff0050]">About</a>
+      <a href="contact.html" class="block py-2 text-white/80 hover:text-[#ff0050]">Contact</a>
+    </div>
+  </nav>
+
+  <section class="min-h-screen pt-24 py-20 relative">
+    <div class="hero-glow"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,_rgba(255,0,80,0.08),transparent_50%),radial-gradient(ellipse_at_bottom_right,_rgba(0,242,234,0.06),transparent_50%)]"></div>
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-14">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#ff0050]/10 border border-[#ff0050]/20 text-[#ff0050] text-sm font-medium mb-4">
+          <i class="fas fa-info-circle"></i> About Us
+        </div>
+        <h1 class="text-4xl sm:text-5xl font-bold text-white">How It Works</h1>
+        <p class="text-white/40 mt-3 max-w-xl mx-auto">We bridge the gap between the community and TikTok moderation to ensure a safer platform for everyone.</p>
+      </div>
+
+      <!-- Steps -->
+      <div class="grid md:grid-cols-3 gap-6 mb-16">
+        <div class="glass-card p-6 text-center relative">
+          <div class="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-gradient-to-br from-[#ff0050] to-[#e60046] flex items-center justify-center text-white font-bold text-sm">1</div>
+          <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-[#ff0050]/20 to-transparent border border-[#ff0050]/20 flex items-center justify-center mb-4">
+            <i class="fas fa-pen text-[#ff0050] text-2xl"></i>
+          </div>
+          <h3 class="text-white font-semibold mb-2">Submit Report</h3>
+          <p class="text-white/40 text-sm">Fill out the form with the account details and reason for your report.</p>
+        </div>
+        <div class="glass-card p-6 text-center relative">
+          <div class="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-gradient-to-br from-[#ff0050] to-[#e60046] flex items-center justify-center text-white font-bold text-sm">2</div>
+          <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-[#ff0050]/20 to-transparent border border-[#ff0050]/20 flex items-center justify-center mb-4">
+            <i class="fas fa-search text-[#ff0050] text-2xl"></i>
+          </div>
+          <h3 class="text-white font-semibold mb-2">We Review</h3>
+          <p class="text-white/40 text-sm">Our team carefully reviews each report and verifies the violation.</p>
+        </div>
+        <div class="glass-card p-6 text-center relative">
+          <div class="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-gradient-to-br from-[#ff0050] to-[#e60046] flex items-center justify-center text-white font-bold text-sm">3</div>
+          <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-[#ff0050]/20 to-transparent border border-[#ff0050]/20 flex items-center justify-center mb-4">
+            <i class="fas fa-gavel text-[#ff0050] text-2xl"></i>
+          </div>
+          <h3 class="text-white font-semibold mb-2">Action Taken</h3>
+          <p class="text-white/40 text-sm">If valid, the report is escalated to TikTok for appropriate action.</p>
+        </div>
+      </div>
+
+      <!-- Stats & Mission -->
+      <div class="grid md:grid-cols-2 gap-8 mb-16">
+        <div class="glass-card p-8">
+          <h3 class="text-white text-xl font-bold mb-4">Our Mission</h3>
+          <p class="text-white/50 leading-relaxed mb-6">TikTokReporter is a community-driven initiative dedicated to making TikTok a safer space. We empower users to report violations easily and anonymously, ensuring that harmful content and abusive accounts are dealt with swiftly.</p>
+          <div class="flex items-center gap-4 text-sm">
+            <div class="flex items-center gap-2 text-white/60">
+              <i class="fas fa-check-circle text-green-400"></i> 12,400+ Reports
+            </div>
+            <div class="flex items-center gap-2 text-white/60">
+              <i class="fas fa-check-circle text-green-400"></i> 8,700+ Banned
+            </div>
+          </div>
+        </div>
+        <div class="glass-card p-8">
+          <h3 class="text-white text-xl font-bold mb-4">What We Report</h3>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-3 text-white/50">
+              <i class="fas fa-user-slash text-[#ff0050] mt-1"></i>
+              <span><strong class="text-white/80">Harassment</strong> &mdash; Bullying, threats, or targeted abuse.</span>
+            </li>
+            <li class="flex items-start gap-3 text-white/50">
+              <i class="fas fa-ban text-[#ff0050] mt-1"></i>
+              <span><strong class="text-white/80">Hate Speech</strong> &mdash; Content promoting hatred or discrimination.</span>
+            </li>
+            <li class="flex items-start gap-3 text-white/50">
+              <i class="fas fa-bug text-[#ff0050] mt-1"></i>
+              <span><strong class="text-white/80">Spam & Scams</strong> &mdash; Fraudulent or misleading content.</span>
+            </li>
+            <li class="flex items-start gap-3 text-white/50">
+              <i class="fas fa-exclamation-triangle text-[#ff0050] mt-1"></i>
+              <span><strong class="text-white/80">Inappropriate</strong> &mdash; NSFW or age-inappropriate material.</span>
+            </li>
+            <li class="flex items-start gap-3 text-white/50">
+              <i class="fas fa-mask text-[#ff0050] mt-1"></i>
+              <span><strong class="text-white/80">Impersonation</strong> &mdash; Fake accounts pretending to be others.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- FAQ -->
+      <div class="glass-card p-8">
+        <h3 class="text-white text-xl font-bold mb-6 text-center">Frequently Asked Questions</h3>
+        <div class="space-y-3 max-w-3xl mx-auto">
+          <div class="faq-item">
+            <button class="faq-btn w-full flex items-center justify-between text-white/80 text-left py-3 px-4 rounded-xl hover:bg-white/5 transition">
+              <span>Is my report anonymous?</span>
+              <i class="fas fa-chevron-down text-white/30 transition-transform"></i>
+            </button>
+            <div class="faq-answer px-4 pb-3 text-white/40 text-sm">Yes, your identity is never shared. All reports are submitted anonymously to protect your privacy.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-btn w-full flex items-center justify-between text-white/80 text-left py-3 px-4 rounded-xl hover:bg-white/5 transition">
+              <span>How long does it take?</span>
+              <i class="fas fa-chevron-down text-white/30 transition-transform"></i>
+            </button>
+            <div class="faq-answer px-4 pb-3 text-white/40 text-sm">Most reports are reviewed within 24-48 hours. Complex cases may take longer.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-btn w-full flex items-center justify-between text-white/80 text-left py-3 px-4 rounded-xl hover:bg-white/5 transition">
+              <span>What happens after I report?</span>
+              <i class="fas fa-chevron-down text-white/30 transition-transform"></i>
+            </button>
+            <div class="faq-answer px-4 pb-3 text-white/40 text-sm">Your report is reviewed by our team, verified, and then escalated to TikTok for enforcement action.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-btn w-full flex items-center justify-between text-white/80 text-left py-3 px-4 rounded-xl hover:bg-white/5 transition">
+              <span>Can I submit multiple reports?</span>
+              <i class="fas fa-chevron-down text-white/30 transition-transform"></i>
+            </button>
+            <div class="faq-answer px-4 pb-3 text-white/40 text-sm">Yes, you can submit as many reports as needed. Each report is handled independently.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-white/5 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-2 text-white/40 text-sm">
+          <div class="w-6 h-6 rounded-lg bg-gradient-to-br from-[#ff0050] to-[#00f2ea] flex items-center justify-center">
+            <i class="fab fa-tiktok text-white text-xs"></i>
+          </div>
+          TikTokReporter &mdash; Keeping TikTok Safe
+        </div>
+        <div class="flex items-center gap-6 text-white/30 text-sm">
+          <a href="index.html" class="hover:text-white/60 transition">Home</a>
+          <a href="history.html" class="hover:text-white/60 transition">History</a>
+          <a href="about.html" class="hover:text-white/60 transition">About</a>
+          <a href="contact.html" class="hover:text-white/60 transition">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="fixed bottom-6 right-6 z-50 glass-card px-6 py-4 flex items-center gap-3 text-white text-sm translate-y-4 opacity-0 pointer-events-none transition-all duration-300"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | TikTok Reporter</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="fixed top-0 w-full z-50 bg-[#0a0a0a]/80 backdrop-blur-xl border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-[#ff0050] to-[#00f2ea] flex items-center justify-center">
+            <i class="fab fa-tiktok text-white text-lg"></i>
+          </div>
+          <span class="text-white font-bold text-lg tracking-tight">TikTok<span class="text-[#ff0050]">Reporter</span></span>
+        </a>
+        <div class="hidden md:flex items-center gap-1">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="history.html" class="nav-link">History</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="contact.html" class="nav-link active">Contact</a>
+        </div>
+        <button id="mobileMenuBtn" class="md:hidden text-white/60 hover:text-white text-xl p-2">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden px-4 pb-4 border-t border-white/5 pt-3">
+      <a href="index.html" class="block py-2 text-white/80 hover:text-[#ff0050]">Home</a>
+      <a href="history.html" class="block py-2 text-white/80 hover:text-[#ff0050]">History</a>
+      <a href="about.html" class="block py-2 text-white/80 hover:text-[#ff0050]">About</a>
+      <a href="contact.html" class="block py-2 text-white/80 hover:text-[#ff0050]">Contact</a>
+    </div>
+  </nav>
+
+  <section class="min-h-screen pt-24 py-20 relative">
+    <div class="hero-glow"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,_rgba(0,242,234,0.08),transparent_50%)]"></div>
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-14">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#ff0050]/10 border border-[#ff0050]/20 text-[#ff0050] text-sm font-medium mb-4">
+          <i class="fas fa-headset"></i> Get in Touch
+        </div>
+        <h1 class="text-4xl sm:text-5xl font-bold text-white">Contact Us</h1>
+        <p class="text-white/40 mt-3 max-w-lg mx-auto">Have questions, feedback, or need help? Reach out to our support team.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-8">
+        <!-- Contact Form -->
+        <div class="glass-card p-6 sm:p-8">
+          <h3 class="text-white text-lg font-semibold mb-6">Send a Message</h3>
+          <form id="contactForm" novalidate>
+            <div class="mb-4">
+              <input type="text" id="contactName" placeholder="Your Name" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder:text-white/20 focus:outline-none focus:border-[#ff0050]/50 focus:ring-1 focus:ring-[#ff0050]/30 transition-all" />
+            </div>
+            <div class="mb-4">
+              <input type="email" id="contactEmail" placeholder="Your Email" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder:text-white/20 focus:outline-none focus:border-[#ff0050]/50 focus:ring-1 focus:ring-[#ff0050]/30 transition-all" />
+            </div>
+            <div class="mb-4">
+              <select id="contactSubject" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-white/50 focus:outline-none focus:border-[#ff0050]/50 focus:ring-1 focus:ring-[#ff0050]/30 transition-all">
+                <option value="" disabled selected>Select a subject</option>
+                <option value="Report Issue">Report Issue</option>
+                <option value="Feedback">Feedback</option>
+                <option value="Support">Support Request</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="mb-4">
+              <textarea id="contactMessage" rows="5" placeholder="Your message..." class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder:text-white/20 focus:outline-none focus:border-[#ff0050]/50 focus:ring-1 focus:ring-[#ff0050]/30 transition-all resize-none"></textarea>
+            </div>
+            <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#ff0050] to-[#e60046] text-white font-semibold hover:shadow-lg hover:shadow-[#ff0050]/25 transition-all duration-300 flex items-center justify-center gap-2">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="space-y-6">
+          <div class="glass-card p-6 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#ff0050]/20 to-transparent border border-[#ff0050]/20 flex items-center justify-center shrink-0">
+              <i class="fas fa-envelope text-[#ff0050]"></i>
+            </div>
+            <div>
+              <h4 class="text-white font-semibold mb-1">Email Us</h4>
+              <p class="text-white/40 text-sm">support@tiktokreporter.com</p>
+              <p class="text-white/30 text-xs mt-1">We reply within 24 hours</p>
+            </div>
+          </div>
+          <div class="glass-card p-6 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#ff0050]/20 to-transparent border border-[#ff0050]/20 flex items-center justify-center shrink-0">
+              <i class="fas fa-comment-dots text-[#ff0050]"></i>
+            </div>
+            <div>
+              <h4 class="text-white font-semibold mb-1">Live Chat</h4>
+              <p class="text-white/40 text-sm">Coming soon</p>
+              <p class="text-white/30 text-xs mt-1">Real-time support is on the way</p>
+            </div>
+          </div>
+          <div class="glass-card p-6 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#ff0050]/20 to-transparent border border-[#ff0050]/20 flex items-center justify-center shrink-0">
+              <i class="fab fa-twitter text-[#ff0050]"></i>
+            </div>
+            <div>
+              <h4 class="text-white font-semibold mb-1">Twitter / X</h4>
+              <p class="text-white/40 text-sm">@TikTokReporter</p>
+              <p class="text-white/30 text-xs mt-1">Follow us for updates</p>
+            </div>
+          </div>
+          <div class="glass-card p-6 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#ff0050]/20 to-transparent border border-[#ff0050]/20 flex items-center justify-center shrink-0">
+              <i class="fas fa-clock text-[#ff0050]"></i>
+            </div>
+            <div>
+              <h4 class="text-white font-semibold mb-1">Response Time</h4>
+              <p class="text-white/40 text-sm">Typically within 24 hours</p>
+              <p class="text-white/30 text-xs mt-1">Monday - Friday, 9AM - 6PM EST</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-white/5 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-2 text-white/40 text-sm">
+          <div class="w-6 h-6 rounded-lg bg-gradient-to-br from-[#ff0050] to-[#00f2ea] flex items-center justify-center">
+            <i class="fab fa-tiktok text-white text-xs"></i>
+          </div>
+          TikTokReporter &mdash; Keeping TikTok Safe
+        </div>
+        <div class="flex items-center gap-6 text-white/30 text-sm">
+          <a href="index.html" class="hover:text-white/60 transition">Home</a>
+          <a href="history.html" class="hover:text-white/60 transition">History</a>
+          <a href="about.html" class="hover:text-white/60 transition">About</a>
+          <a href="contact.html" class="hover:text-white/60 transition">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="fixed bottom-6 right-6 z-50 glass-card px-6 py-4 flex items-center gap-3 text-white text-sm translate-y-4 opacity-0 pointer-events-none transition-all duration-300"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
